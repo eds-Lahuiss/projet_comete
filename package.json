@@ -1,0 +1,18 @@
+{
+    "name": "projet-comete",
+    "version": "0.1.0",
+    "description": "Comète : expérience web immersive sur l'oralité du territoire corse à travers des tableaux.",
+    "private": true,
+    "type": "module",
+    "scripts": {
+      "dev": "vite",
+      "build": "vite build",
+      "preview": "vite preview"
+    },
+    "dependencies": {
+      "three": "^0.160.0"
+    },
+    "devDependencies": {
+      "vite": "^5.0.0"
+    }
+  }
